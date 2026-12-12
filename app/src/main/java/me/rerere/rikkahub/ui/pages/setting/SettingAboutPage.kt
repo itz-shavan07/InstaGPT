@@ -212,7 +212,7 @@ fun SettingAboutPage() {
                         item(
                             onClick = { context.openUrl("https://github.com/rikkahub/rikkahub") },
                             leadingContent = { CardGroupIcon(HugeIcons.Earth, containerColor = containerColor, contentColor = contentColor) },
-                            supportingContent = { Text("RikkaHub (upstream project)") },
+                            supportingContent = { Text(stringResource(R.string.about_page_original_project_desc)) },
                             headlineContent = { Text(stringResource(R.string.about_page_original_project)) },
                         )
                         item(
