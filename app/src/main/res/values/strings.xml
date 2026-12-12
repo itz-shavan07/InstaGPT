@@ -4,6 +4,7 @@
   <string name="about_page_license">License</string>
   <string name="about_page_project">Project</string>
   <string name="about_page_original_project">Original project</string>
+  <string name="about_page_original_project_desc">InstaGPT is based on the open-source RikkaHub project.</string>
   <string name="about_page_system">System</string>
   <string name="about_page_title">About</string>
   <string name="about_page_version">Version</string>
