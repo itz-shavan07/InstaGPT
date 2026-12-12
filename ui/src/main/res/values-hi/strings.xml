@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="sketch_dialog_undo">पूर्ववत करें</string>
+  <string name="sketch_dialog_redo">फिर से करें</string>
+  <string name="sketch_dialog_clear">साफ़ करें</string>
+  <string name="sketch_dialog_eraser">मिटाने वाला</string>
+  <string name="sketch_dialog_discard_title">ड्रॉइंग हटाएँ?</string>
+  <string name="sketch_dialog_discard_message">आपकी ड्रॉइंग खो जाएगी।</string>
+  <string name="sketch_dialog_custom_color">कस्टम रंग</string>
+  <string name="sketch_dialog_paper">कैनवास</string>
+  <string name="sketch_dialog_choose_image">इमेज चुनें</string>
+  <string name="sketch_dialog_remove_image">इमेज हटाएँ</string>
+  <string name="sketch_dialog_image_load_failed">इमेज लोड नहीं हो सकी</string>
+  <string name="sketch_dialog_brush_pen">पेन</string>
+  <string name="sketch_dialog_brush_marker">मार्कर</string>
+  <string name="sketch_dialog_brush_highlighter">हाइलाइटर</string>
+  <string name="sketch_dialog_text">टेक्स्ट</string>
+  <string name="sketch_dialog_select">चुनें</string>
+  <string name="chart_mode_chart">चार्ट</string>
+  <string name="chart_mode_table">टेबल</string>
+  <string name="image_crop_rotate">घुमाएँ</string>
+  <string name="image_crop_reset">रीसेट</string>
+  <string name="image_crop_original">मूल आकार</string>
+  <string name="image_crop_load_failed">इमेज लोड नहीं हो सकी</string>
+  <string name="image_crop_failed">इमेज क्रॉप नहीं हो सकी</string>
+</resources>
