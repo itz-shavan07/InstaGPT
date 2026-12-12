@@ -1949,4 +1949,9 @@
   <string name="accessibility_provider_added">Added</string>
   <string name="provider_discount_badge">10% discount</string>
   <string name="accessibility_app_logo">InstaGPT app logo</string>
+  <string name="community_group_one">RikkaHub Group 1</string>
+  <string name="community_group_two">RikkaHub Group 2</string>
+  <string name="community_group_three">RikkaHub Group 3</string>
+  <string name="community_douyin_group">Douyin Group 1</string>
+  <string name="community_group_number_copied">Group number copied</string>
 </resources>
