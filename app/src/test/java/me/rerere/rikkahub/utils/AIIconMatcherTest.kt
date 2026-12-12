@@ -7,6 +7,13 @@ import org.junit.Test
 class AIIconMatcherTest {
 
     @Test
+    fun `auto and legacy Rikka names use InstaGPT brand icon`() {
+        listOf("Auto", "RikkaHub", "Rikka").forEach { name ->
+            assertEquals(name, "instagpt.svg", computeAIIconByName(name))
+        }
+    }
+
+    @Test
     fun `sean ai provider and rumeng models match sean ai icon`() {
         listOf(
             "Sean AI",
