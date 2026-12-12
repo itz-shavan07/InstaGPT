@@ -643,7 +643,7 @@
   <string name="setting_asr_configure_step_itn">Enable ITN</string>
   <string name="setting_asr_configure_step_itn_desc">Inverse Text Normalization: convert spoken numbers to digits (e.g. 三百 → 300)</string>
   <string name="setting_asr_configure_step_timestamp">Enable Timestamps</string>
-  <string name="setting_asr_configure_step_timestamp_desc">Return word-level timestamps in delta events. Disabled by default to save tokens (rikkahub does not consume them yet)</string>
+  <string name="setting_asr_configure_step_timestamp_desc">Return word-level timestamps in delta events. Disabled by default to save tokens (InstaGPT does not use them yet)</string>
   <string name="setting_asr_configure_step_hotwords">Hotwords</string>
   <string name="setting_asr_configure_step_hotwords_desc">Comma-separated list of hotwords to boost recognition accuracy for proper nouns / domain terms</string>
   <string name="setting_asr_page_add_provider">Add ASR Provider</string>
@@ -1949,9 +1949,9 @@
   <string name="accessibility_provider_added">Added</string>
   <string name="provider_discount_badge">10% discount</string>
   <string name="accessibility_app_logo">InstaGPT app logo</string>
-  <string name="community_group_one">RikkaHub Group 1</string>
-  <string name="community_group_two">RikkaHub Group 2</string>
-  <string name="community_group_three">RikkaHub Group 3</string>
+  <string name="community_group_one">Original RikkaHub Group 1</string>
+  <string name="community_group_two">Original RikkaHub Group 2</string>
+  <string name="community_group_three">Original RikkaHub Group 3</string>
   <string name="community_douyin_group">Douyin Group 1</string>
   <string name="community_group_number_copied">Group number copied</string>
   <string name="setting_tts_page_provider_volcengine">Volcano Engine</string>
