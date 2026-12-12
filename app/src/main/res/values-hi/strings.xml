@@ -1945,4 +1945,8 @@
   <string name="chain_of_thought_summary_steps">चरण: %1$d</string>
   <string name="setting_display_page_swipe_to_conversation_map_title">बातचीत का नक्शा खोलने के लिए बाईं ओर स्वाइप करें</string>
   <string name="setting_display_page_swipe_to_conversation_map_desc">Conversation Map खोलने के लिए चैट पेज पर बाईं ओर स्वाइप करें। फ़ॉर्मूले या कोड स्क्रॉल करते समय गलती से खुलने से बचाने के लिए इसे बंद करें।</string>
+  <string name="accessibility_clear_search">खोज साफ़ करें</string>
+  <string name="accessibility_provider_added">जोड़ा गया</string>
+  <string name="provider_discount_badge">10% छूट</string>
+  <string name="accessibility_app_logo">InstaGPT ऐप का लोगो</string>
 </resources>
