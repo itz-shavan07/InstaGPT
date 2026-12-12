@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <style name="Theme.Rikkahub" parent="android:Theme.Material.Light.NoActionBar">
-    <item name="android:windowBackground">#FFFEF7FF</item>
+  <style name="Theme.InstaGPT" parent="android:Theme.Material.Light.NoActionBar">
+    <item name="android:windowBackground">@drawable/instagpt_splash_screen</item>
   </style>
+  <style name="Theme.InstaGPT.Starting" parent="Theme.InstaGPT" />
 </resources>
