@@ -90,6 +90,25 @@ jobs:
           # 写入Google Services配置
           echo '${{ secrets.GOOGLE_SERVICES_JSON }}' > app/google-services.json
 
+      - name: Validate Firebase configuration
+        run: |
+          python3 - <<'PY'
+          import json
+          import sys
+
+          with open("app/google-services.json", encoding="utf-8") as config_file:
+              config = json.load(config_file)
+          packages = [
+              client.get("client_info", {}).get("android_client_info", {}).get("package_name")
+              for client in config.get("client", [])
+          ]
+          expected = "com.shavan.instagpt"
+          if expected not in packages:
+              print(f"::error::GOOGLE_SERVICES_JSON has no Firebase client for {expected}.")
+              sys.exit(1)
+          print(f"Firebase config validated for {expected}.")
+          PY
+
       - name: Gradle Build
         run: |
           chmod +x gradlew
