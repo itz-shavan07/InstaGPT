@@ -5,8 +5,14 @@
   <string name="oauth_notification_text">ब्राउज़र से अनुमति मिलने की प्रतीक्षा है…</string>
   <string name="oauth_callback_success_title">प्रमाणीकरण पूरा हुआ</string>
   <string name="oauth_callback_success_message">खाता सफलतापूर्वक कनेक्ट हो गया है।</string>
-  <string name="oauth_callback_success_hint">इस टैब को बंद करके ऐप पर वापस आ सकते हैं।</string>
+  <string name="oauth_callback_success_hint">इस टैब को बंद करके InstaGPT पर वापस आ सकते हैं।</string>
   <string name="oauth_callback_error_title">प्रमाणीकरण विफल</string>
   <string name="oauth_callback_error_message">प्रदाता ने इस अनुरोध को स्वीकृति नहीं दी।</string>
-  <string name="oauth_callback_error_hint">इस टैब को बंद करें और ऐप से फिर प्रयास करें।</string>
+  <string name="oauth_callback_error_hint">इस टैब को बंद करें और InstaGPT से फिर प्रयास करें।</string>
+  <string name="oauth_callback_invalid_title">अमान्य प्रमाणीकरण कॉलबैक</string>
+  <string name="oauth_callback_invalid_message">प्रमाणीकरण कॉलबैक में जानकारी मौजूद नहीं है या उसकी समय-सीमा समाप्त हो गई है।</string>
+  <string name="oauth_callback_invalid_hint">InstaGPT पर वापस जाएँ और फिर से प्रमाणीकरण शुरू करें।</string>
+  <string name="oauth_callback_handled_title">प्रमाणीकरण पहले ही पूरा हो चुका है</string>
+  <string name="oauth_callback_handled_message">इस प्रमाणीकरण कॉलबैक को पहले ही पूरा किया जा चुका है।</string>
+  <string name="oauth_callback_handled_hint">आप सुरक्षित रूप से इस टैब को बंद करके InstaGPT पर लौट सकते हैं।</string>
 </resources>
