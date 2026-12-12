@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="bing_desc">ध्यान दें: Bing खोज क्रॉलर पर आधारित है, इसलिए यह अस्थिर हो सकती है।</string>
+  <string name="bing_desc">ध्यान दें: Bing खोज क्रॉलर पर आधारित है, इसलिए यह अस्थिर हो सकती है और इसका उपयोग करने की सलाह नहीं दी जाती।</string>
   <string name="click_to_get_api_key">API Key प्राप्त करने के लिए टैप करें</string>
-  <string name="searxng_desc_1">settings.yml में JSON फ़ॉर्मेट सक्षम होना चाहिए:</string>
+  <string name="searxng_desc_1">settings.yml में JSON फ़ॉर्मेट का समर्थन सक्षम करें:</string>
+  <string name="searxng_desc_2">search:\n  formats:\n    - html\n    - json</string>
+  <string name="custom_js_desc">QuickJS द्वारा संचालित कस्टम सर्च प्रदाता। search(query, resultSize) और वैकल्पिक रूप से scrape(urls) फ़ंक्शन लागू करें। HTTP अनुरोधों के लिए fetch(url, options?) का उपयोग करें।</string>
 </resources>
