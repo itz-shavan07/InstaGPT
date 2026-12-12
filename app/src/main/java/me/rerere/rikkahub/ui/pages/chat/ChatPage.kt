@@ -114,6 +114,7 @@ fun ChatPage(id: Uuid, text: String?, files: List<Uri>, nodeId: Uuid? = null) {
     )
     val navController = LocalNavController.current
     val scope = rememberCoroutineScope()
+    val selectModelMessage = stringResource(R.string.chat_page_voice_select_model)
 
     val setting by vm.settings.collectAsStateWithLifecycle()
     val conversation by vm.conversation.collectAsStateWithLifecycle()
@@ -394,7 +395,7 @@ private fun ChatPageContent(
                     },
                     onSendClick = {
                         if (currentChatModel == null) {
-                            toaster.show(context.getString(R.string.chat_page_voice_select_model), type = ToastType.Error)
+                            toaster.show(selectModelMessage, type = ToastType.Error)
                             return@ChatInput
                         }
                         if (inputState.isEditing()) {
