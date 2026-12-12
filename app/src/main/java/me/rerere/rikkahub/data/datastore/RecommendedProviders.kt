@@ -20,6 +20,31 @@ import kotlin.uuid.Uuid
  */
 val RECOMMENDED_PROVIDERS: List<ProviderSetting> = listOf(
     ProviderSetting.OpenAI(
+        id = Uuid.parse("8e41c8b7-6c7f-4f17-a6df-2b8f35b8c901"),
+        name = "NVIDIA NIM",
+        baseUrl = "https://integrate.api.nvidia.com/v1",
+        apiKey = "",
+        enabled = true,
+        description = {
+            FullDescription(
+                text = "NVIDIA-hosted AI models through the OpenAI-compatible Chat Completions API. Add your NVIDIA API key, then load or add a model supported by your NVIDIA API Catalog account.",
+                DescriptionLink(
+                    prefix = "API Catalog: ",
+                    text = "https://build.nvidia.com",
+                    url = "https://build.nvidia.com"
+                ),
+                DescriptionLink(
+                    prefix = "Create API key: ",
+                    text = "https://build.nvidia.com/settings",
+                    url = "https://build.nvidia.com/settings"
+                ),
+            )
+        },
+        shortDescription = {
+            ShortDescription("NVIDIA-hosted models · OpenAI-compatible API")
+        },
+    ),
+    ProviderSetting.OpenAI(
         id = Uuid.parse("3de58b04-7ac6-4f25-8880-2e2638aeb1d6"),
         name = "STA1N API🍪",
         baseUrl = "https://sta1n.ai/v1",
