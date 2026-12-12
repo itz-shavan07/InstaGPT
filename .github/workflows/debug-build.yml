@@ -47,11 +47,38 @@ jobs:
           GOOGLE_SERVICES_JSON: ${{ secrets.GOOGLE_SERVICES_JSON }}
         run: |
           if [ -z "$GOOGLE_SERVICES_JSON" ]; then
-            echo "::error::Missing GOOGLE_SERVICES_JSON repository secret."
+            echo "::error::Missing GOOGLE_SERVICES_JSON repository secret. Add the full contents of google-services.json in Settings > Secrets and variables > Actions."
+            echo "::error::Register the Firebase Android app package me.rerere.rikkahub.debug for the githubDebug build."
             exit 1
           fi
           printf '%s' "$GOOGLE_SERVICES_JSON" > app/google-services.json
-          python3 -m json.tool app/google-services.json > /dev/null
+          python3 - <<'PY'
+          import json
+          import sys
+
+          path = "app/google-services.json"
+          expected_package = "me.rerere.rikkahub.debug"
+
+          try:
+              with open(path, encoding="utf-8") as config_file:
+                  config = json.load(config_file)
+          except (OSError, json.JSONDecodeError) as error:
+              print(f"::error::GOOGLE_SERVICES_JSON is not a valid JSON config: {error}")
+              sys.exit(1)
+
+          packages = [
+              client.get("client_info", {}).get("android_client_info", {}).get("package_name")
+              for client in config.get("client", [])
+          ]
+          if expected_package not in packages:
+              print(
+                  f"::error::Firebase config has no client for {expected_package}. "
+                  "Register this exact Android package in Firebase and download the updated google-services.json."
+              )
+              sys.exit(1)
+
+          print(f"Firebase config validated for {expected_package}.")
+          PY
 
       - name: Set up Gradle cache
         uses: actions/cache@v4
