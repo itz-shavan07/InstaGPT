@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">InstaGPT</string>
+  <string name="about_page_github">GitHub</string>
+  <string name="about_page_license">लाइसेंस</string>
+  <string name="about_page_system">सिस्टम</string>
+  <string name="about_page_title">ऐप के बारे में</string>
+  <string name="about_page_version">संस्करण</string>
+  <string name="about_page_website">वेबसाइट</string>
+  <string name="about_page_project">प्रोजेक्ट</string>
+  <string name="about_page_original_project">मूल प्रोजेक्ट</string>
+  <string name="add">जोड़ें</string>
+  <string name="back">वापस</string>
+  <string name="cancel">रद्द करें</string>
+  <string name="confirm">पुष्टि करें</string>
+  <string name="save">सहेजें</string>
+  <string name="delete">हटाएँ</string>
+  <string name="close">बंद करें</string>
+  <string name="menu">मेन्यू</string>
+  <string name="setting_page_about">ऐप के बारे में</string>
+  <string name="setting_page_about_desc">इस ऐप के बारे में जानकारी</string>
+  <string name="setting_page_web_server_desc">वेब के माध्यम से InstaGPT का उपयोग करने दें</string>
+  <string name="assistant_page_title">सहायक की सेटिंग</string>
+  <string name="assistant_page_save">सहेजें</string>
+  <string name="assistant_page_cancel">रद्द करें</string>
+  <string name="assistant_page_confirm">पुष्टि करें</string>
+  <string name="quick_start_page_setup_desc">InstaGPT स्वयं AI मॉडल उपलब्ध नहीं कराता। चैट शुरू करने के लिए किसी मॉडल प्रदाता को कनेक्ट करें।</string>
+  <string name="backup_page_backup_now">अभी बैकअप लें</string>
+  <string name="backup_page_restore">पुनर्स्थापित करें</string>
+  <string name="backup_page_restore_success">बैकअप सफलतापूर्वक पुनर्स्थापित हुआ</string>
+</resources>
