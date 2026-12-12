@@ -142,7 +142,7 @@ fun SettingAboutPage() {
                         Box(
                             modifier = Modifier
                                 .size(136.dp)
-                                .semantics { contentDescription = "Logo" }
+                                .semantics { contentDescription = context.getString(R.string.accessibility_app_logo) }
                                 .onGloballyPositioned { logoCoordinates = it }
                                 .graphicsLayer {
                                     scaleX = logoScale
