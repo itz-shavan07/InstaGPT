@@ -298,4 +298,16 @@
   <string name="db_migrating">डेटाबेस माइग्रेट हो रहा है...</string>
   <string name="deep_thinking">गहन विचार</string>
   <string name="deep_thinking_seconds">%1$.1f सेकंड तक विचार किया</string>
+  <string name="asr_button_content_description">आवाज़ पहचान</string>
+  <string name="asr_button_stop">रोकें</string>
+  <string name="assistant_page_add">जोड़ें</string>
+  <string name="assistant_page_delete">हटाएँ</string>
+  <string name="assistant_page_remove">हटाएँ</string>
+  <string name="audio">ऑडियो</string>
+  <string name="avatar_cancel">रद्द करें</string>
+  <string name="avatar_url_confirm">पुष्टि करें</string>
+  <string name="backup_page_backup_success">बैकअप सफल रहा</string>
+  <string name="backup_page_delete">हटाएँ</string>
+  <string name="backup_page_restore_now">पुनर्स्थापित करें</string>
+  <string name="built_in_search_description">मॉडल की अंतर्निहित खोज सुविधा चालू करें</string>
 </resources>
