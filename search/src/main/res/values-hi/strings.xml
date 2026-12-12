@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="bing_desc">ध्यान दें: Bing खोज क्रॉलर पर आधारित है, इसलिए यह अस्थिर हो सकती है।</string>
+  <string name="click_to_get_api_key">API Key प्राप्त करने के लिए टैप करें</string>
+  <string name="searxng_desc_1">settings.yml में JSON फ़ॉर्मेट सक्षम होना चाहिए:</string>
+</resources>
