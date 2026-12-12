@@ -48,7 +48,7 @@ jobs:
         run: |
           if [ -z "$GOOGLE_SERVICES_JSON" ]; then
             echo "::error::Missing GOOGLE_SERVICES_JSON repository secret. Add the full contents of google-services.json in Settings > Secrets and variables > Actions."
-            echo "::error::Register the Firebase Android app package me.rerere.rikkahub.debug for the githubDebug build."
+            echo "::error::Register the Firebase Android app package com.shavan.instagpt.debug for the githubDebug build."
             exit 1
           fi
           printf '%s' "$GOOGLE_SERVICES_JSON" > app/google-services.json
@@ -57,7 +57,7 @@ jobs:
           import sys
 
           path = "app/google-services.json"
-          expected_package = "me.rerere.rikkahub.debug"
+          expected_package = "com.shavan.instagpt.debug"
 
           try:
               with open(path, encoding="utf-8") as config_file:
