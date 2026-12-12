@@ -854,6 +854,7 @@
   <string name="setting_page_extensions">एक्सटेंशन</string>
   <string name="setting_page_extensions_desc">Prompt Injection, Skills और अन्य चीज़ें प्रबंधित करें</string>
   <string name="setting_page_general_settings">सामान्य सेटिंग</string>
+  <string name="setting_page_advanced_settings">उन्नत सेटिंग और इंटीग्रेशन</string>
   <string name="setting_page_interaction_notification_settings">इंटरैक्शन और सूचनाएँ</string>
   <string name="setting_page_mcp">MCP</string>
   <string name="setting_page_mcp_desc">MCP सर्वर कॉन्फ़िगर करें</string>
