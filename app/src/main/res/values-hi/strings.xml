@@ -9,6 +9,7 @@
   <string name="about_page_website">वेबसाइट</string>
   <string name="about_page_project">प्रोजेक्ट</string>
   <string name="about_page_original_project">मूल प्रोजेक्ट</string>
+  <string name="about_page_original_project_desc">InstaGPT, ओपन-सोर्स RikkaHub प्रोजेक्ट पर आधारित है।</string>
   <string name="add">जोड़ें</string>
   <string name="back">वापस</string>
   <string name="cancel">रद्द करें</string>
