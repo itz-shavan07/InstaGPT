@@ -485,17 +485,17 @@ private fun ProviderConfigWarningCard(onClick: () -> Unit) {
 }
 
 private data class QQGroup(
-    val name: String,
+    val nameRes: Int,
     val key: String? = null,
     val number: String? = null,
     val icon: ImageVector = TencentQQIcon,
 )
 
 private val QQ_GROUPS = listOf(
-    QQGroup("RikkaHub 一群", "4POE46u9e_zoy1TkNfWdCvueR9CKFJdk"),
-    QQGroup("RikkaHub 二群", "Qsm0whzbPsm1UyNpR683ulLyMZ2Pqrw0"),
-    QQGroup("RikkaHub 三群", "Qc9oP-9tXioZeQEvEvI2_owWtBAIx3lS"),
-    QQGroup("抖音一群", number = "569655479852", icon = HugeIcons.Tiktok),
+    QQGroup(R.string.community_group_one, "4POE46u9e_zoy1TkNfWdCvueR9CKFJdk"),
+    QQGroup(R.string.community_group_two, "Qsm0whzbPsm1UyNpR683ulLyMZ2Pqrw0"),
+    QQGroup(R.string.community_group_three, "Qc9oP-9tXioZeQEvEvI2_owWtBAIx3lS"),
+    QQGroup(R.string.community_douyin_group, number = "569655479852", icon = HugeIcons.Tiktok),
 )
 
 @Composable
@@ -513,7 +513,7 @@ private fun QQGroupBottomSheet(onDismiss: () -> Unit) {
                     onClick = {
                         if (group.number != null) {
                             context.writeClipboardText(group.number)
-                            Toast.makeText(context, "群号已复制", Toast.LENGTH_SHORT).show()
+                            Toast.makeText(context, context.getString(R.string.community_group_number_copied), Toast.LENGTH_SHORT).show()
                         } else {
                             context.joinQQGroup(group.key)
                         }
@@ -530,7 +530,7 @@ private fun QQGroupBottomSheet(onDismiss: () -> Unit) {
                         )
                     },
                 ) {
-                    Text(group.name)
+                    Text(context.getString(group.nameRes))
                 }
             }
         }
