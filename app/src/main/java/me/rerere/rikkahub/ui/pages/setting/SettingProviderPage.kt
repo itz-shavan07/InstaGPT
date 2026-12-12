@@ -199,7 +199,7 @@ fun SettingProviderPage(vm: SettingVM = koinViewModel()) {
                 trailingIcon = {
                     if (searchQuery.isNotEmpty()) {
                         IconButton(onClick = { searchQuery = "" }) {
-                            Icon(HugeIcons.Cancel01, contentDescription = "Clear")
+                            Icon(HugeIcons.Cancel01, contentDescription = stringResource(R.string.accessibility_clear_search))
                         }
                     }
                 },
@@ -366,7 +366,7 @@ private fun RecommendProviderItem(
             }
             FilledTonalIconButton(onClick = onAdd, enabled = !added) {
                 if (added) {
-                    Icon(HugeIcons.Tick02, contentDescription = "已添加")
+                    Icon(HugeIcons.Tick02, contentDescription = stringResource(R.string.accessibility_provider_added))
                 } else {
                     Icon(HugeIcons.Add01, contentDescription = stringResource(R.string.setting_provider_page_add))
                 }
@@ -718,7 +718,7 @@ private fun ProviderItem(
                     }
                     if (provider.name == "AiHubMix") {
                         Tag(type = TagType.INFO) {
-                            Text("10% 优惠")
+                            Text(stringResource(R.string.provider_discount_badge))
                         }
                     }
                 }
