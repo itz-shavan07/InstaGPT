@@ -444,7 +444,7 @@ private val TTSProviderSetting.typeName: String
         is TTSProviderSetting.Step -> "Step"
         is TTSProviderSetting.ElevenLabs -> "ElevenLabs"
         is TTSProviderSetting.FishAudio -> "Fish Audio"
-        is TTSProviderSetting.Volcengine -> "火山引擎"
+        is TTSProviderSetting.Volcengine -> stringResource(R.string.setting_tts_page_provider_volcengine)
         is TTSProviderSetting.DeepSeek -> "DeepSeek"
     }
 
